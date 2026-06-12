@@ -1,5 +1,5 @@
-def main():
-    print("Hello from drone-autonomy!")
+def main() -> None:
+    print("drone-autonomy: scaffold alive")
 
 
 if __name__ == "__main__":
